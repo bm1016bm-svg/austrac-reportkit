@@ -139,6 +139,8 @@ The diff inventories named declarations and selected types, occurrence constrain
 
 [`official-schema.yml`](.github/workflows/official-schema.yml) is a deliberately separate manual integration workflow. It downloads the package from AUSTRAC, checks the pinned archive SHA-256, validates AUSTRAC's included sample with the official XSD 1.1 schema and uploads only `provenance.json` as evidence. It is not a required pull-request check because AUSTRAC availability is outside this project's control.
 
+AUSTRAC timed out from the first GitHub-hosted run on 28 August 2026, matching the local automation environment. The browser-download plus `schema import` path remains the working fallback. A content-free record of the successful local official-sample validation is committed as [`docs/evidence/smr-v3.0-verification.json`](docs/evidence/smr-v3.0-verification.json).
+
 Both workflows grant only `contents: read`, disable persisted checkout credentials and pin every action to an immutable commit SHA. A failed official-schema run can mean a code regression, an AUSTRAC outage or changed upstream bytes; inspect it rather than bypassing the pin.
 
 ## Inspect the supported profile

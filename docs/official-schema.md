@@ -20,6 +20,8 @@ SMR-3-0.xsd SHA-256: f78c9679777b02734d9ad47828effa31fbae3b6dc387ad98f600212b2cc
 
 These values were calculated from the package downloaded on 28 August 2026. They are a project release pin, **not an AUSTRAC-published checksum**.
 
+The repository records the corresponding official-sample test result in [`docs/evidence/smr-v3.0-verification.json`](evidence/smr-v3.0-verification.json). The evidence contains hashes and results only, not AUSTRAC's package or sample content.
+
 Fetch it:
 
 ```powershell
@@ -39,3 +41,7 @@ The import path performs the same extraction and local provenance checks. Becaus
 ## When the pin fails
 
 Do not immediately replace the expected hash. Download the package through the official document-library page, compare its contents and specification revision with the reviewed package, run `schema-diff`, rerun the official sample test and document the change in `CHANGELOG.md`. Only then update the pin and release a new ReportKit version.
+
+## Automated-host availability
+
+On 28 August 2026, the AUSTRAC package request timed out from both the local automation environment and a GitHub-hosted runner, while manual browser download remained available. For that reason, official-schema fetching is a manually triggered external integration probe and is not a required pull-request check. The supported fallback is browser download followed by `schema import`.

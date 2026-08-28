@@ -1,0 +1,46 @@
+{
+  "evidence_version": "1.0",
+  "generated_at_utc": "2026-08-28T09:29:29.0513865Z",
+  "tool": {
+    "name": "AUSTRAC ReportKit",
+    "version": "0.4.0"
+  },
+  "source": {
+    "document_library": "https://www.austrac.gov.au/industry-and-business/austrac-online/austrac-online-guides-and-resources/austrac-online-document-library",
+    "package_url": "https://www.austrac.gov.au/sites/default/files/2026-06/SMR%20v3.0%20schema%20and%20SMR%20v3.0%20specifications%20document.zip"
+  },
+  "artifacts": {
+    "archive": {
+      "bytes": 1403585,
+      "sha256": "a28625164c29915473408351b3ffc02d79fe3f136c4ef80945a2e40acb77d668"
+    },
+    "schema": {
+      "path_in_archive": "AUSTRAC-SMR-3-0/SMR-3-0.xsd",
+      "bytes": 83204,
+      "sha256": "f78c9679777b02734d9ad47828effa31fbae3b6dc387ad98f600212b2ccc1e79"
+    },
+    "specification_html": {
+      "path_in_archive": "AUSTRAC-SMR-3-0/SMR-3-0.html",
+      "bytes": 2047199,
+      "sha256": "2aaaa145c902ad26e3fad04b0334e43fa4ce09aefca97c193a85d42e937cd6b6"
+    },
+    "official_sample_extracted_from_appendix_d": {
+      "utf8_bytes": 15010,
+      "sha256": "57e060cd1df59c5a4a1d55b717b356a18e9623837bdc6db58fdfcfd29d25f57f"
+    }
+  },
+  "verification": {
+    "engine": "xmlschema.XMLSchema11 4.3.2",
+    "python": "3.12.13",
+    "platform": "Windows 11",
+    "official_sample_schema_valid": true,
+    "official_sample_xsd_errors": 0,
+    "test_suite_passed": 20,
+    "test_suite_failed": 0
+  },
+  "limitations": [
+    "This evidence records locally calculated hashes and test results; it is not an AUSTRAC signature or acceptance decision.",
+    "The AUSTRAC document library does not publish an independent checksum.",
+    "The official package contents are not redistributed by this repository."
+  ]
+}
