@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smrList xmlns="http://austrac.gov.au/schema/reporting/SMR-3-0">
+  <reAustracAccountNumber>100000</reAustracAccountNumber>
+  <submitterAustracAccountNumber>100000</submitterAustracAccountNumber>
+  <fileName>different.xml</fileName>
+  <reportCount>1</reportCount>
+  <smr><suspGrounds><groundsForSuspicion>The customer made transfers inconsistent with the expected account activity. The reporting entity formed a suspicion because the funds were rapidly dispersed to unrelated beneficiaries after receipt.</groundsForSuspicion></suspGrounds></smr>
+</smrList>

@@ -1,0 +1,43 @@
+name: Official Schema Verification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: AUSTRAC SMR v3.0 XSD 1.1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install package
+        run: python -m pip install .
+      - name: Fetch reviewed AUSTRAC package
+        run: >-
+          austrac-reportkit schema fetch
+          --destination vendor/austrac/smr-v3.0
+      - name: Verify package provenance
+        run: >-
+          austrac-reportkit schema verify
+          --destination vendor/austrac/smr-v3.0
+      - name: Validate AUSTRAC's included sample
+        run: python -m unittest discover -s tests -p test_validator.py -v
+      - name: Upload provenance evidence
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: austrac-smr-v3-provenance
+          path: vendor/austrac/smr-v3.0/provenance.json
+          if-no-files-found: error
+          retention-days: 30

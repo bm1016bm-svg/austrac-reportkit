@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE smrList [<!ENTITY xxe SYSTEM "file:///etc/passwd">]>
+<smrList xmlns="http://austrac.gov.au/schema/reporting/SMR-3-0"><reAustracAccountNumber>&xxe;</reAustracAccountNumber><submitterAustracAccountNumber>100000</submitterAustracAccountNumber><fileName>xxe.xml</fileName><reportCount>0</reportCount></smrList>

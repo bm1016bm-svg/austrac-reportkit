@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NON-OFFICIAL synthetic subset. Test use only. Do not validate production filings with this file. -->
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:vc="http://www.w3.org/2007/XMLSchema-versioning" xmlns:smr="http://austrac.gov.au/schema/reporting/SMR-3-0" vc:minVersion="1.1" targetNamespace="http://austrac.gov.au/schema/reporting/SMR-3-0" elementFormDefault="qualified" xpathDefaultNamespace="##targetNamespace">
+  <xsd:element name="smrList">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element name="reAustracAccountNumber" type="xsd:string"/>
+        <xsd:element name="submitterAustracAccountNumber" type="xsd:string"/>
+        <xsd:element name="fileName" type="xsd:string"/>
+        <xsd:element name="reportCount" type="xsd:nonNegativeInteger"/>
+        <xsd:element name="smr" minOccurs="1" maxOccurs="unbounded">
+          <xsd:complexType><xsd:sequence><xsd:element name="suspGrounds"><xsd:complexType><xsd:sequence><xsd:element name="groundsForSuspicion" type="xsd:string"/></xsd:sequence></xsd:complexType></xsd:element></xsd:sequence></xsd:complexType>
+        </xsd:element>
+      </xsd:sequence>
+      <xsd:assert test="reportCount = count(smr)"/>
+    </xsd:complexType>
+  </xsd:element>
+</xsd:schema>

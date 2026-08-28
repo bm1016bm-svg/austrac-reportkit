@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "austrac-reportkit"
+version = "0.4.0"
+description = "Local XML/XSD pre-upload checks for AUSTRAC electronic reports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "AUSTRAC ReportKit contributors" }]
+keywords = ["AUSTRAC", "SMR", "XML", "XSD 1.1", "AML", "compliance engineering"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+  "lxml>=5.2,<7",
+  "xmlschema>=4.3,<5",
+]
+
+[project.urls]
+Homepage = "https://github.com/bm1016bm-svg/austrac-reportkit"
+Repository = "https://github.com/bm1016bm-svg/austrac-reportkit"
+Issues = "https://github.com/bm1016bm-svg/austrac-reportkit/issues"
+
+[project.scripts]
+austrac-reportkit = "austrac_reportkit.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["austrac_reportkit*"]

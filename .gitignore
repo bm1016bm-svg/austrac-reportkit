@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+/reports/
+.playwright-cli/
+output/playwright/
+.qa-venv*/
+*.sarif
+vendor/austrac/smr-v3.0/*
+!vendor/austrac/smr-v3.0/README.md
+vendor/austrac/*.zip

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smrList xmlns="http://austrac.gov.au/schema/reporting/SMR-3-0">
+  <reAustracAccountNumber>100000</reAustracAccountNumber>
+  <submitterAustracAccountNumber>100000</submitterAustracAccountNumber>
+  <fileName>sensitive.xml</fileName>
+  <reportCount>1</reportCount>
+  <smr><suspGrounds><groundsForSuspicion>SECRET-CUSTOMER-123 used placeholder N/A and supplied TFN 123456782 with wallet 0x0123456789abcdef0123456789abcdef01234567.</groundsForSuspicion></suspGrounds></smr>
+</smrList>
